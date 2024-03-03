@@ -1,0 +1,1 @@
+![](https://savasto.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F78550f96-e31a-4f6e-995b-30686bd1d67e%2F3de74c3d-c799-486b-9c97-15ed1d2faa78%2FgitExercisesOlga.png?table=block&id=91218d60-153a-40e1-891b-5cfbacc8d1e6&spaceId=78550f96-e31a-4f6e-995b-30686bd1d67e&width=2000&userId=&cache=v2)
