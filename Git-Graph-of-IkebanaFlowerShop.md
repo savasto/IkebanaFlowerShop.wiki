@@ -1,2 +1,2 @@
 My git progress
-![Branches of IkebanaFlowerShop](https://savasto.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F78550f96-e31a-4f6e-995b-30686bd1d67e%2Ffa3aa976-fa89-4b43-96b8-9a3d2d529e15%2FgitMergeBranch.png?table=block&id=d8a8d3fa-77f5-4a23-828b-58576b22759a&spaceId=78550f96-e31a-4f6e-995b-30686bd1d67e&width=2000&userId=&cache=v2)
+![](https://savasto.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F78550f96-e31a-4f6e-995b-30686bd1d67e%2F4a44d3d9-802a-472b-9cb0-145247596bcf%2FgitFlowers.png?table=block&id=dd2bac4c-067f-4568-9445-5b0b2316a7a2&spaceId=78550f96-e31a-4f6e-995b-30686bd1d67e&width=2000&userId=&cache=v2)
