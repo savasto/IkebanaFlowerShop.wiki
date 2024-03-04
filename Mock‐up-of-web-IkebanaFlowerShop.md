@@ -25,3 +25,6 @@
 
 6. Orders
 ![](https://savasto.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F78550f96-e31a-4f6e-995b-30686bd1d67e%2F2526b8b3-7e07-4554-9261-fb9206925be0%2Forders.png?table=block&id=a2a77583-05f4-4955-9899-39468dcf3760&spaceId=78550f96-e31a-4f6e-995b-30686bd1d67e&width=2000&userId=&cache=v2)
+
+7. FakeData
+![](https://savasto.notion.site/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F78550f96-e31a-4f6e-995b-30686bd1d67e%2F327a7918-a778-49e8-bbb6-b99063ccfcdc%2Ffakedata2.png?table=block&id=fb4ff2e3-5f7e-4edf-83e6-1a7b482dbb7d&spaceId=78550f96-e31a-4f6e-995b-30686bd1d67e&width=2000&userId=&cache=v2)
